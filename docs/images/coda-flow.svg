@@ -42,7 +42,7 @@
 
     <rect x="500" y="40" width="230" height="60" rx="8" fill="#0F4C75" stroke="#1A9FD4" stroke-width="1.5" />
     <text x="615" y="66" font-size="15" font-weight="600" fill="#FFFFFF">Your LLM provider</text>
-    <text x="615" y="85" font-size="11" fill="#B8DCF0">7 supported &#183; your API key</text>
+    <text x="615" y="85" font-size="11" fill="#B8DCF0">8 cloud &#183; or self-hosted</text>
 
     <!-- Tools that run on the user's own machine -->
     <rect x="250" y="150" width="740" height="150" rx="10" fill="none" stroke="#5C93B0" stroke-width="1.5" stroke-dasharray="6 4" />
