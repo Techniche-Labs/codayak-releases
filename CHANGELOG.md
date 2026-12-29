@@ -6,6 +6,13 @@ Codayak is a free AI coding workbench for Windows 10 and 11, built for .NET and 
 
 ---
 
+## [1.8.1] — 2026-12-29
+
+- **Download:** [Codayak_Setup_1.8.1.exe](https://github.com/Techniche-Labs/codayak-releases/releases/tag/v1.8.1) — signed by TECHNICHE LABS PTY. LTD.
+- **Requirements:** the same as 1.8.0.
+
+- **Minor update:** Included the Microsoft Visual C++ runtime so it can run on computers that do not have the runtime already installed.
+
 ## [1.8.0] — 2026-12-29
 
 - **Download:** [Codayak_Setup_1.8.0.exe](https://github.com/Techniche-Labs/codayak-releases/releases/tag/v1.8.0) — signed by TECHNICHE LABS PTY. LTD.
@@ -684,6 +691,7 @@ Codayak 1.8.0 is built for prompt cache efficiency and fewer tokens, and it chec
 
 ---
 
+[1.8.1]: https://github.com/Techniche-Labs/codayak-releases/releases/tag/v1.8.1
 [1.8.0]: https://github.com/Techniche-Labs/codayak-releases/releases/tag/v1.8.0
 [1.7.0]: https://github.com/Techniche-Labs/codayak-releases/releases/tag/v1.7.0
 [1.6.0]: https://github.com/Techniche-Labs/codayak-releases/releases/tag/v1.6.0

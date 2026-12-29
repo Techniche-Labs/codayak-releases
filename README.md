@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/platform-Windows-0078d4" alt="Platform: Windows">
   <img src="https://img.shields.io/badge/.NET-8-512bd4" alt="Built on .NET 8">
   <img src="https://img.shields.io/badge/licence-free%20for%20personal%20%26%20commercial%20use-2ea44f" alt="Licence: free for personal and commercial use">
-<img src="https://img.shields.io/badge/version-1.8.0-informational" alt="Version 1.8.0">
+<img src="https://img.shields.io/badge/version-1.8.1-informational" alt="Version 1.8.1">
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@ Point Codayak at a .NET repository and describe the change in plain language. It
 **Or use the signed installer:**
 
 1. **[Download the latest release](https://github.com/Techniche-Labs/codayak-releases/releases/latest)** — grab `Codayak_Setup_x.y.z.exe` from the Assets list and run it. The installer and application are Authenticode-signed, timestamped, by **TECHNICHE LABS PTY. LTD.**
-2. **Requirements** — 64-bit Windows 10 (1809) or later / Windows 11. The .NET runtime is included (from 1.7.0), so there is nothing extra to install; the installer only checks for the Microsoft Edge WebView2 Runtime (already present on Windows 11) and directs you to it if missing.
+2. **Requirements** — 64-bit Windows 10 (1809) or later / Windows 11. The .NET runtime (from 1.7.0) and the Microsoft Visual C++ runtime (from 1.8.1) are included, so there is nothing extra to install; the installer only checks for the Microsoft Edge WebView2 Runtime (already present on Windows 11) and directs you to it if missing.
 3. **Connect a provider** — Codayak needs an API key for at least one supported LLM provider (Anthropic, OpenAI, xAI, Google, MiniMax, Moonshot, Zhipu or Microsoft), or a local model server such as Ollama, which needs no key.
 4. **Choose who it's for.** The installer asks whether to install for all users (needs administrator rights) or **for me only** (no elevation needed).
 5. **Windows SmartScreen may warn on first run of a new release because it's new** — click **More info**, confirm the publisher is **TECHNICHE LABS PTY. LTD.**, then click **Run anyway**.

@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/platform-Windows-0078d4" alt="Platform: Windows">
   <img src="https://img.shields.io/badge/.NET-8-512bd4" alt="Built on .NET 8">
   <img src="https://img.shields.io/badge/licence-free%20for%20personal%20%26%20commercial%20use-2ea44f" alt="Licence: free for personal and commercial use">
-<img src="https://img.shields.io/badge/version-1.8.0-informational" alt="Version 1.8.0">
+<img src="https://img.shields.io/badge/version-1.8.1-informational" alt="Version 1.8.1">
 </p>
 
 For a short overview of what Codayak is and why you'd use it, see [README.md](README.md).
@@ -2641,7 +2641,7 @@ All configurable in **Settings → Hot Keys**, and your choices persist across r
 
 ## Versioning
 
-Codayak versions read `Major.Minor.Build` — for example `1.8.0`. **Major** changes for a breaking change, **Minor** for a feature release, and **Build** for fixes in between. The version you are running is shown bottom-right of the main window (for example `Build v1.8.0 (13 November 2026)`) — quote it when reporting an issue.
+Codayak versions read `Major.Minor.Build` — for example `1.8.1`. **Major** changes for a breaking change, **Minor** for a feature release, and **Build** for fixes in between. The version you are running is shown bottom-right of the main window (for example `Build v1.8.1 (29 December 2026)`) — quote it when reporting an issue.
 
 ### Update check
 

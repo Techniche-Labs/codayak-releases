@@ -33,6 +33,14 @@ Licences for this section were checked on the project's release page and on nuge
 
 The client packages are pulled in through ModelContextProtocol.Core; its version is pinned in Coda.Tools.csproj.
 
+## Microsoft Visual C++ runtime (added in 1.8.1)
+
+This component is not open source. Microsoft supplies it under its own licence terms.
+
+| Component | Version | Licence | Used for |
+|---|---|---|---|
+| Microsoft Visual C++ runtime (msvcp140.dll, msvcp140_1.dll, msvcp140_codecvt_ids.dll, vcruntime140.dll, vcruntime140_1.dll) | 14.44.35211 | Microsoft Software License Terms | Running the Windows native libraries that Codayak includes |
+
 ## Not used
 
 The following were considered for PDF work and rejected because of their licence terms: PDFsharp and MigraDoc 6.5 (AGPL-3.0-only), QuestPDF (revenue-capped Community licence) and iText (AGPL).
